@@ -2003,20 +2003,38 @@ img {
   }
 }
 @media (max-width: 600px) {
-  .navbar {
-    top: 10px;
+  .navbar,
+  .navbar.scrolled {
+    top: 8px;
     width: calc(100% - 20px);
+    border-radius: 16px;
+  }
+  .nav-container {
+    padding: 8px 14px;
+    min-height: 52px;
   }
   .brand-name {
-    font-size: 0.92rem;
+    font-size: 0.9rem;
   }
   .brand-logo-icon {
-    width: 34px;
-    height: 34px;
-    font-size: 1rem;
+    width: 32px;
+    height: 32px;
+    font-size: 0.95rem;
+  }
+  .hero-fullwidth {
+    background: linear-gradient(160deg, #f8fafc 0%, #eff6ff 55%, #dbeafe 100%);
+  }
+  .hero-fullwidth-bg {
+    display: none !important;
   }
   .hero-fullwidth-content-wrapper {
-    padding: 96px 16px 28px 16px;
+    padding: 76px 14px 24px 14px;
+    gap: 20px;
+  }
+  .hero-badge-pill {
+    font-size: 0.78rem;
+    padding: 6px 12px;
+    margin-bottom: 12px;
   }
   .hero-left-column,
   .hero-right-widget,
@@ -2026,13 +2044,21 @@ img {
     min-width: 0;
   }
   .hero-company-super {
-    font-size: 0.85rem;
+    font-size: 0.8rem;
     letter-spacing: 0.14em;
+    margin-bottom: 6px;
   }
   .hero-main-title {
-    font-size: clamp(1.85rem, 7.5vw, 2.5rem);
+    font-size: 1.75rem;
+    line-height: 1.18;
+    margin-bottom: 12px;
     overflow-wrap: break-word;
     word-wrap: break-word;
+  }
+  .hero-desc {
+    font-size: 0.94rem;
+    line-height: 1.55;
+    margin-bottom: 20px;
   }
   .services-grid,
   .fleet-grid {
