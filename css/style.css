@@ -1377,7 +1377,7 @@ img {
 
 .services-grid-6 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
   gap: 32px;
 }
 
@@ -1969,11 +1969,28 @@ img {
 }
 
 @media (max-width: 900px) {
+  .top-bar {
+    display: none;
+  }
+  .navbar {
+    top: 12px;
+    width: calc(100% - 24px);
+  }
   .nav-menu, .nav-actions {
     display: none;
   }
   .mobile-toggle {
-    display: flex;
+    display: flex !important;
+    flex-shrink: 0;
+    margin-right: 4px;
+  }
+  .brand-name {
+    font-size: 1rem;
+  }
+  .page-hero,
+  .subpage-hero,
+  body > section:first-of-type {
+    padding-top: 110px !important;
   }
   .footer-grid-4 {
     grid-template-columns: 1fr 1fr;
@@ -1986,6 +2003,62 @@ img {
   }
 }
 @media (max-width: 600px) {
+  .navbar {
+    top: 10px;
+    width: calc(100% - 20px);
+  }
+  .brand-name {
+    font-size: 0.92rem;
+  }
+  .brand-logo-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+  }
+  .hero-fullwidth-content-wrapper {
+    padding: 96px 16px 28px 16px;
+  }
+  .hero-left-column,
+  .hero-right-widget,
+  .hero-btn-group {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .hero-company-super {
+    font-size: 0.85rem;
+    letter-spacing: 0.14em;
+  }
+  .hero-main-title {
+    font-size: clamp(1.85rem, 7.5vw, 2.5rem);
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+  }
+  .services-grid,
+  .fleet-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .service-item-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+  .contact-details-box,
+  .contact-form-white-card,
+  .contact-form-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    padding: 20px 16px !important;
+  }
+  .contact-form-white-card form > div,
+  .contact-form-card form > div,
+  .contact-form-grid,
+  .contact-details-box .btn-group,
+  .contact-details-box > div {
+    grid-template-columns: 1fr !important;
+    flex-direction: column !important;
+  }
   .footer-grid-4 {
     grid-template-columns: 1fr;
   }
